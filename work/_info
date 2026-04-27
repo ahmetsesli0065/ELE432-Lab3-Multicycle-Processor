@@ -5,6 +5,10 @@ Z0 !s12c _opt
 Z1 !s99 nomlopt
 R0
 R1
+R0
+R1
+R0
+R1
 !s11f vlog 2025.2 2025.05, May 31 2025
 13
 !s112 1.1
@@ -12,146 +16,420 @@ R1
 !i10e 25
 !i10f 100
 cModel Technology
-Z2 dC:/Users/LENOVO/Desktop/fpga/Lab2
+dC:/Users/LENOVO/Desktop/fpga/Lab2
 T_opt
 !i145 1
 !i144 0
-!s110 1776866295
-Vd>b3D=_^77[hOPSkS]g9E2
+!s110 1777294654
+V1QFPeFY;YZ;M:YaDOn5Gi3
 04 9 4 work testbench fast 0
-=1-cc5ef87c90cd-69e8d3f7-a0-1e4c
+=1-cc5ef87c90cd-69ef5d3d-3dd-8734
 R1
 !s12f OEM100
 !s12b OEM100
-!s124 OEM10U5 
+!s124 OEM10U23 
 !s135 nogc
 o-quiet -auto_acc_if_foreign -work work +acc
 tCvgOpt 0 defaultOptions 1107585188
 n@_opt
 OL;O;2025.2;82
-R2
-valudec
-Z3 2C:/Users/LENOVO/Desktop/fpga/HW2/controller.sv
-Z4 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
-Z5 !s110 1776871527
+valu
+Z2 2C:/Users/LENOVO/Desktop/fpga/HW2/datapath.sv
+Z3 DXx6 sv_std 3 std 0 22 @5XbY]_OacJl=`ToSm<M^0
+Z4 !s110 1777294638
 !i10b 1
-!s100 elUaz]CmZJR7E`jKWBLg:1
-IcW3?H<`@WHD5_mc1Vel8O0
+!s100 iZ6k3U0M2`]h5YO]8_flf2
+I;WmPUYSX?RMEK>>8EN<KI0
 S1
-Z6 dC:/Users/LENOVO/Desktop/fpga/HW2
-Z7 w1776871525
-Z8 8C:/Users/LENOVO/Desktop/fpga/HW2/controller.sv
-Z9 FC:/Users/LENOVO/Desktop/fpga/HW2/controller.sv
-!i122 7
-L0 51 28
-Z10 VDg1SIo80bB@j0V0VzS_@n1
-Z11 OL;L;2025.2;82
+Z5 dC:/Users/LENOVO/Desktop/fpga/HW2
+Z6 w1777293278
+Z7 8C:/Users/LENOVO/Desktop/fpga/HW2/datapath.sv
+Z8 FC:/Users/LENOVO/Desktop/fpga/HW2/datapath.sv
+!i122 14
+L0 148 23
+Z9 VDg1SIo80bB@j0V0VzS_@n1
+Z10 OL;L;2025.2;82
 r1
 !s85 0
 31
-Z12 !s108 1776871527.000000
-!s107 C:/Users/LENOVO/Desktop/fpga/HW2/controller.sv|
-Z13 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/LENOVO/Desktop/fpga/HW2/controller.sv|
+Z11 !s108 1777294638.000000
+Z12 !s107 C:/Users/LENOVO/Desktop/fpga/HW2/datapath.sv|
+Z13 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/LENOVO/Desktop/fpga/HW2/datapath.sv|
 !i113 0
 Z14 o-work work -sv -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
 Z15 tCvgOpt 0 defaultOptions 1085333592
-vcontroller
+valudec
+Z16 2C:/Users/LENOVO/Desktop/fpga/HW2/controller.sv
 R3
 R4
+!i10b 1
+!s100 Ld;dTgK@cfMlZZ^Ro>bN=3
+I;OzBOGnmZCIKD?P@l98WJ1
+S1
 R5
+Z17 w1777293314
+Z18 8C:/Users/LENOVO/Desktop/fpga/HW2/controller.sv
+Z19 FC:/Users/LENOVO/Desktop/fpga/HW2/controller.sv
+!i122 13
+L0 51 27
+R9
+R10
+r1
+!s85 0
+31
+R11
+Z20 !s107 C:/Users/LENOVO/Desktop/fpga/HW2/controller.sv|
+Z21 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/LENOVO/Desktop/fpga/HW2/controller.sv|
+!i113 0
+R14
+R15
+vcontroller
+R16
+R3
+R4
 !i10b 1
 !s100 ENG>@9A_olKFNdH0kB]=V0
 IQO:^]CihfnmYW@He:D9J;3
 S1
-R6
-R7
-R8
-R9
-!i122 7
+R5
+R17
+R18
+R19
+!i122 13
 L0 1 33
+R9
 R10
-R11
 r1
 !s85 0
 31
+R11
+R20
+R21
+!i113 0
+R14
+R15
+vdatapath
+R2
+R3
+R4
+!i10b 1
+!s100 CBKA>aR5LYQR3a4]QRPJQ0
+IARaaYcaC_az9FZkiQ`D;23
+S1
+R5
+R6
+R7
+R8
+!i122 14
+L0 1 75
+R9
+R10
+r1
+!s85 0
+31
+R11
 R12
-Z16 !s107 C:/Users/LENOVO/Desktop/fpga/HW2/controller.sv|
+R13
+!i113 0
+R14
+R15
+vextend
+R2
+R3
+R4
+!i10b 1
+!s100 9Zo=TZ`mW0[YNVh@TACTc2
+ILNXJL:L[:HHF_aX?gLLz=2
+S1
+R5
+R6
+R7
+R8
+!i122 14
+L0 134 12
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+vflopenr
+R2
+R3
+R4
+!i10b 1
+!s100 CU19lC1Co2_o^G0H[AXZd1
+I?bf1df07flm<n<2]h^az81
+S1
+R5
+R6
+R7
+R8
+!i122 14
+L0 81 8
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+vflopr
+R2
+R3
+R4
+!i10b 1
+!s100 dMH?OUT0725KQNIWM<Ra`3
+IkR1DoVKgQSSY;ndLW?SDg2
+S1
+R5
+R6
+R7
+R8
+!i122 14
+L0 91 8
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
 R13
 !i113 0
 R14
 R15
 vinstrdec
+R16
 R3
 R4
-R5
 !i10b 1
 !s100 h30J=D14gCOiQ2HYzBf_`0
 I3V]iRH[Z=P9aJJRi4c6Pg1
 S1
-R6
-R7
-R8
-R9
-!i122 7
+R5
+R17
+R18
+R19
+!i122 13
 L0 35 15
+R9
 R10
-R11
 r1
 !s85 0
 31
-R12
-R16
-R13
+R11
+R20
+R21
 !i113 0
 R14
 R15
 vmainfsm
+R16
 R3
 R4
-R5
 !i10b 1
-!s100 nCAZQ[H5]IPF;F36=?ifi2
-Imi>MDH9QKH0U:4RzmZ:?c1
+!s100 joK7Phi?l`=BUXWC1ESHB2
+I0Ej?ozO2?UR`8OD6dg5az2
 S1
-R6
-R7
-R8
+R5
+R17
+R18
+R19
+!i122 13
+L0 79 150
 R9
-!i122 7
-L0 80 150
 R10
-R11
 r1
 !s85 0
 31
+R11
+R20
+R21
+!i113 0
+R14
+R15
+vmem
+Z22 2C:/Users/LENOVO/Desktop/fpga/HW2/top.sv
+R3
+R4
+!i10b 1
+!s100 bTlAkm4`a0IE@BLKGVS023
+I>TRCbAnEglEnMc@8GYIKB3
+S1
+R5
+Z23 w1777293859
+Z24 8C:/Users/LENOVO/Desktop/fpga/HW2/top.sv
+Z25 FC:/Users/LENOVO/Desktop/fpga/HW2/top.sv
+!i122 16
+L0 21 19
+R9
+R10
+r1
+!s85 0
+31
+R11
+Z26 !s107 C:/Users/LENOVO/Desktop/fpga/HW2/top.sv|
+Z27 !s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/LENOVO/Desktop/fpga/HW2/top.sv|
+!i113 0
+R14
+R15
+vmux2
+R2
+R3
+R4
+!i10b 1
+!s100 L;[PB3]Hd^7JghnZj<g;n1
+I:b:PBfFJgBo37mck;KLM10
+S1
+R5
+R6
+R7
+R8
+!i122 14
+L0 101 6
+R9
+R10
+r1
+!s85 0
+31
+R11
 R12
-R16
 R13
 !i113 0
 R14
 R15
-vtestbench
-2C:/Users/LENOVO/Desktop/fpga/HW2/testbench.sv
+vmux3
+R2
+R3
 R4
-!s110 1776864775
 !i10b 1
-!s100 8<V;FofKTfbVa_KFoU?fP3
-IkSONlHIeda<gHcZ4c`PPk2
+!s100 j@^]`A=7kRKh3eoLZbWz_1
+IV^3=S9ha4HmA_BNYMLQm30
 S1
+R5
 R6
-w1776864237
-8C:/Users/LENOVO/Desktop/fpga/HW2/testbench.sv
-FC:/Users/LENOVO/Desktop/fpga/HW2/testbench.sv
-!i122 5
-L0 6 80
+R7
+R8
+!i122 14
+L0 109 6
+R9
 R10
-R11
 r1
 !s85 0
 31
-!s108 1776864775.000000
-!s107 C:/Users/LENOVO/Desktop/fpga/HW2/testbench.sv|
-!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/LENOVO/Desktop/fpga/HW2/testbench.sv|
+R11
+R12
+R13
+!i113 0
+R14
+R15
+vregfile
+R2
+R3
+R4
+!i10b 1
+!s100 1_l^G27YY_nF3>9W>z>4>3
+Ib7k;?WmTGD^bo=KciV^Kk0
+S1
+R5
+R6
+R7
+R8
+!i122 14
+L0 117 15
+R9
+R10
+r1
+!s85 0
+31
+R11
+R12
+R13
+!i113 0
+R14
+R15
+vriscv
+2C:/Users/LENOVO/Desktop/fpga/HW2/riscv.sv
+R3
+R4
+!i10b 1
+!s100 Y0d]T4J@W=H^`dRhG723N2
+I?6iV4H:i74lodI4_i]Q;;0
+S1
+R5
+w1777294630
+8C:/Users/LENOVO/Desktop/fpga/HW2/riscv.sv
+FC:/Users/LENOVO/Desktop/fpga/HW2/riscv.sv
+!i122 15
+L0 1 31
+R9
+R10
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/LENOVO/Desktop/fpga/HW2/riscv.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/LENOVO/Desktop/fpga/HW2/riscv.sv|
+!i113 0
+R14
+R15
+vtestbench
+2C:/Users/LENOVO/Desktop/fpga/HW2/riscv_testbench.sv
+R3
+R4
+!i10b 1
+!s100 L3;b5UQYKASI]3UfU_7V81
+ISm]EAKSH@al6_7eI4]98S0
+S1
+R5
+w1777289173
+8C:/Users/LENOVO/Desktop/fpga/HW2/riscv_testbench.sv
+FC:/Users/LENOVO/Desktop/fpga/HW2/riscv_testbench.sv
+!i122 17
+L0 1 37
+R9
+R10
+r1
+!s85 0
+31
+R11
+!s107 C:/Users/LENOVO/Desktop/fpga/HW2/riscv_testbench.sv|
+!s90 -reportprogress|300|-work|work|-vopt|-sv|-stats=none|C:/Users/LENOVO/Desktop/fpga/HW2/riscv_testbench.sv|
+!i113 0
+R14
+R15
+vtop
+R22
+R3
+R4
+!i10b 1
+!s100 fhkS_LnzJ1kE`[V8OMYGS1
+Ie:if=AXZeO?nmUc7>`EP22
+S1
+R5
+R23
+R24
+R25
+!i122 16
+L0 1 17
+R9
+R10
+r1
+!s85 0
+31
+R11
+R26
+R27
 !i113 0
 R14
 R15

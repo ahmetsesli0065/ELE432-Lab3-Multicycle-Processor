@@ -48,31 +48,30 @@ module instrdec (input  logic [6:0] op,
 
 endmodule
 
-module aludec (input  logic       opb5,
-               input  logic [2:0] funct3,
-               input  logic       funct7b5,
-               input  logic [1:0] ALUOp,
-               output logic [2:0] ALUControl);
+module aludec(input  logic       opb5,
+              input  logic [2:0] funct3,
+              input  logic       funct7b5, 
+              input  logic [1:0] ALUOp,
+              output logic [2:0] ALUControl);
 
-  logic RtypeSub;
+  logic  RtypeSub;
   
-  // Flag to identify an R-type subtract instruction
-  assign RtypeSub = funct7b5 & opb5; 
+  // Check if it is an R-Type instruction (op[5]==1) and funct7[5] is 1 (Subtraction)
+  assign RtypeSub = funct7b5 & opb5;  
 
   always_comb
     case(ALUOp)
-      // Mapped to match controller.tv (MIPS-style)
-      2'b00:                ALUControl = 3'b010; // ADD
-      2'b01:                ALUControl = 3'b110; // SUB
-      default: case(funct3) 
+      2'b00:                ALUControl = 3'b000; // Addition for memory access (lw/sw)
+      2'b01:                ALUControl = 3'b001; // Subtraction for branch (beq)
+      default: case(funct3) // R-type or I-type ALU operations (ALUOp == 10)
                  3'b000:  if (RtypeSub) 
-                            ALUControl = 3'b110; // SUB
+                            ALUControl = 3'b001; // sub
                           else          
-                            ALUControl = 3'b010; // ADD
-                 3'b010:    ALUControl = 3'b111; // SLT
-                 3'b110:    ALUControl = 3'b001; // OR
-                 3'b111:    ALUControl = 3'b000; // AND
-                 default:   ALUControl = 3'bxxx; 
+                            ALUControl = 3'b000; // add, addi
+                 3'b010:    ALUControl = 3'b101; // slt, slti
+                 3'b110:    ALUControl = 3'b011; // or, ori
+                 3'b111:    ALUControl = 3'b010; // and, andi
+                 default:   ALUControl = 3'bx;   // Unknown instruction
                endcase
     endcase
 endmodule

@@ -12,29 +12,22 @@ module controller (input  logic       clk,
                    output logic       irwrite, pcwrite,
                    output logic       regwrite, memwrite);
 
-  // FSM'den ALU Decoder'a gidecek olan "ara kablo" (Internal Signal)
   logic [1:0] aluop;
   
-  // FSM'den gelip PCWrite karar?n? etkileyecek olan ara sinyaller
   logic       branch;
   logic       pcupdate;
 
-  // 1. Ana Durum Makinesi'ni (Main FSM) Ça??r ve Ba?la
   mainfsm fsm (.clk(clk), .reset(reset), .op(op), 
                .ResultSrc(resultsrc), .MemWrite(memwrite), .IRWrite(irwrite), 
                .ALUSrcA(alusrca), .ALUSrcB(alusrcb), .AdrSrc(adrsrc), 
                .PCUpdate(pcupdate), .Branch(branch), .RegWrite(regwrite), 
                .ALUOp(aluop));
 
-  // 2. ALU Çözücü'yü (ALU Decoder) Ça??r ve Ba?la
   aludec  ad  (.opb5(op[5]), .funct3(funct3), .funct7b5(funct7b5), 
                .ALUOp(aluop), .ALUControl(alucontrol));
 
-  // 3. Komut Çözücü'yü (Instruction Decoder) Ça??r ve Ba?la
   instrdec id (.op(op), .ImmSrc(immsrc));
 
-  // 4. PCWrite (Program Counter'a yazma) Sinyalinin Mant???
-  // Figure 1'deki "Zero" ve "Branch" kap?lar?n?n (AND ve OR kap?s?) koda dökülmü? hali
   assign pcwrite = (branch & zero) | pcupdate;
 
 endmodule
